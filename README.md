@@ -1,7 +1,7 @@
 # La République à l’Assemblée — site statique
 
 > [!WARNING]
-> C'est une démo, non finalisée, les données et calculs ne sont pas bons Michel.
+> C'est une démo, non finalisée, les données et calculs ne sont pas bons Kévin.
 
 [Mini-site](https://leomignot.github.io/republique-cest-quoi-web/) de démonstration pour explorer les mentions du mot « République » dans les comptes rendus des débats de l’Assemblée nationale (15e et 16e législatures, 2017 – juin 2024).
 
