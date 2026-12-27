@@ -29,7 +29,8 @@ from pathlib import Path
 
 import pandas as pd
 
-# Le script doit rester à la racine de `site/`.
+# TODO : modifier avec la séparation des scripts et du site dans 2 dépôts Git distincts.
+# Le script doit rester à la racine de `site/`. #TODO : modif
 SITE = Path(__file__).resolve().parent
 ROOT = SITE.parent
 DATA_OUT = SITE / "data"

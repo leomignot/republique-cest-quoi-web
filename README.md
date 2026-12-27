@@ -7,8 +7,9 @@ législatures, 2017 – juin 2024).
 Un avertissement figure sur chaque page : les calculs de cette démonstration
 ne sont pas finalisés.
 
-Le site est un side project : son code et son générateur (`site/export_site.py`) vivent dans `site/`, séparés du pipeline d’analyse officiel de la publication (`scripts/`).
 
+**TODO actualiser suite à la séparation des repos**
+~~Le site est un side project : son code et son générateur (`site/export_site.py`) vivent dans `site/`, séparés du pipeline d’analyse officiel de la publication (`scripts/`).~~
 ## Pages
 
 Fichiers :
@@ -19,14 +20,14 @@ Fichiers :
 
 ## Régénérer les données
 
-Depuis la racine du dépôt :
+**TODO actualiser suite à la séparation des repos**
+~~Depuis la racine du dépôt :~~
 
-```bash
-python site/export_site.py
-```
+~~```bash~~
+~~python site/export_site.py~~
+~~```~~
 
-Le script se trouve volontairement dans `site/` : il n’appartient pas au
-pipeline d’analyse officiel.
+~~Le script se trouve volontairement dans `site/` : il n’appartient pas au pipeline d’analyse officiel.~~
 
 Le script lit :
 <!-- #TODO : se passer du fichier mention -->
@@ -50,8 +51,4 @@ NOTE : certains commentaires/données sont écrits en dur dans le html, attentio
 
 ## TODO
 
-- se passer du fichier mention
-- calculer comme il faut ocurence par mots ou supprimer
-- aviser si seuil minimal pour intervention et/ou pour mention répu, etc.
-- ajouter le niv 2 du TM
-- etc.
+
