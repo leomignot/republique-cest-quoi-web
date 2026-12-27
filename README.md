@@ -1,12 +1,11 @@
 # La République à l’Assemblée — site statique
 
-Mini-site de démonstration pour explorer les mentions du mot « République »
-dans les comptes rendus des débats de l’Assemblée nationale (15e et 16e
-législatures, 2017 – juin 2024).
+> [!WARNING]
+> C'est une démo, non finalisée, les données et calculs ne sont pas bons Michel.
 
-Un avertissement figure sur chaque page : les calculs de cette démonstration
-ne sont pas finalisés.
+[Mini-site](https://leomignot.github.io/republique-cest-quoi-web/) de démonstration pour explorer les mentions du mot « République » dans les comptes rendus des débats de l’Assemblée nationale (15e et 16e législatures, 2017 – juin 2024).
 
+Un avertissement figure sur chaque page : les calculs de cette démonstration ne sont pas finalisés.
 
 **TODO actualiser suite à la séparation des repos**
 ~~Le site est un side project : son code et son générateur (`site/export_site.py`) vivent dans `site/`, séparés du pipeline d’analyse officiel de la publication (`scripts/`).~~
@@ -47,8 +46,4 @@ Il écrit :
 - `site/data/labels.json` : libellés publics et étiquettes de recherche ;
 - `site/data/interventions.jsonl` : une ligne par intervention avec extrait.
 
-NOTE : certains commentaires/données sont écrits en dur dans le html, attention si regénération complète des données qui changeraient des éléments (X % mentions par top X orateurs, etc.)
-
-## TODO
-
-
+> NOTE : certains commentaires/données sont pour l'instant écrits en dur dans le html, attention si regénération complète des données qui changeraient des éléments (X % mentions par top X orateurs, etc.)
